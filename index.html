@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ManuService - Ordem de Serviço</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <div class="container">
+
+        <header>
+            <h1>ManuService</h1>
+            <p>Sistema de Ordem de Serviço</p>
+        </header>
+
+        <section class="formulario">
+
+            <h2>Nova Ordem de Serviço</h2>
+
+            <label for="cliente">Nome do cliente</label>
+            <input 
+                type="text" 
+                id="cliente" 
+                placeholder="Digite o nome do cliente"
+            >
+
+            <label for="equipamento">Equipamento</label>
+            <input 
+                type="text" 
+                id="equipamento" 
+                placeholder="Digite o equipamento"
+            >
+
+            <label for="valor">Valor do serviço</label>
+            <input 
+                type="number" 
+                id="valor" 
+                placeholder="Digite o valor"
+            >
+
+            <div class="pagamento">
+                <input type="checkbox" id="avista">
+                <label for="avista">Pagamento à vista</label>
+            </div>
+
+            <button id="btnCadastrar">
+                Cadastrar Ordem de Serviço
+            </button>
+
+        </section>
+
+
+        <section class="ordens">
+
+            <h2>Ordens de Serviço</h2>
+
+            <div id="listaOrdens"></div>
+
+        </section>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
